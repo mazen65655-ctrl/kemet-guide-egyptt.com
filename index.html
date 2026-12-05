@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egypt Country Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🇪🇬 Egypt Country Guide</h1>
+            <p>Explore live data fetched via API</p>
+        </header>
+
+        <main>
+            <button id="loadDataBtn">Fetch Country Data</button>
+            
+            <div id="loading" class="hidden">Loading data from API...</div>
+            
+            <div id="countryCard" class="card hidden">
+                <img id="flagImg" src="" alt="Flag of Egypt">
+                <div class="info-section">
+                    <h2 id="countryName"></h2>
+                    <p><strong>Capital:</strong> <span id="capital"></span></p>
+                    <p><strong>Region:</strong> <span id="region"></span></p>
+                    <p><strong>Population:</strong> <span id="population"></span></p>
+                    <p><strong>Currency:</strong> <span id="currency"></span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
